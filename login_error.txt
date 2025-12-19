@@ -1,0 +1,4 @@
+secretOrPrivateKey must have a value
+Error: secretOrPrivateKey must have a value
+    at module.exports [as sign] (/Users/kirthishshetty/Desktop/Tripo/server/node_modules/jsonwebtoken/sign.js:111:20)
+    at exports.login (/Users/kirthishshetty/Desktop/Tripo/server/controllers/authController.js:45:27)
